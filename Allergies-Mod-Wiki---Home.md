@@ -1,4 +1,3 @@
-# Allergies Mod by Kid Koder
  *__1 in 13__ children have food allergies*. Plus, about 40% of children with food allergies are allergic to one food. *And __1 in 12__ kids have athsma*. Oh, and don't forget seasanol allergies!
  
  ## Help educate the world about allergies and asthma. ##
@@ -12,3 +11,6 @@ None yet!
 
 ## Where to download ##
 This mod can't be downloaded.
+
+###Kid Koder's Official Website####
+[kidkoder.net](http://kidkoder.net "Kid Koder Official Website")
