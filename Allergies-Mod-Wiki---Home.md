@@ -12,5 +12,5 @@ None yet!
 ## Where to download ##
 This mod can't be downloaded.
 
-###Kid Koder's Official Website####
+# Kid Koder's Official Website #
 [kidkoder.net](http://kidkoder.net "Kid Koder Official Website")
